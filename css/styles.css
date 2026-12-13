@@ -7,10 +7,10 @@
 :root {
     /* Color roles */
     --primary: #2E7D4F;             /* app bar, selected chip */
-    --primary-text: #2B794C;        /* green text on light backgrounds */
+    --primary-text: #297348;        /* green text on light backgrounds */
     --on-primary: #FFFFFF;
     --primary-container: #D4F5E0;   /* pronunciation chip */
-    --gold-accent: #8E6907;         /* Word of the Day label */
+    --gold-accent: #886407;         /* Word of the Day label */
     --gold-container: #FFF3D6;      /* Word of the Day gradient start */
     --secondary-container: #FFEDB3; /* usage box */
     --on-gold: #3D2E00;             /* dark text on gold */
@@ -18,8 +18,8 @@
     --surface-container: #F5F0E4;   /* cards, search, chips */
     --surface-container-high: #EDE6D5; /* card hover */
     --on-surface: #1A1C19;          /* main text */
-    --outline: #726D60;             /* secondary text, chevrons */
-    --focus: #2B794C;
+    --outline: #6A6559;             /* secondary text, chevrons */
+    --focus: #297348;
 
     /* Spacing (4px scale) */
     --space-1: 4px;
@@ -222,7 +222,7 @@ main {
     border: 2px solid transparent;
     border-radius: var(--radius-pill);
     background: var(--surface-container)
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23726D60' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E")
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%236A6559' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E")
         no-repeat 16px center;
     color: var(--on-surface);
     font-family: inherit;
