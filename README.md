@@ -23,6 +23,7 @@ css/styles.css      Design system: Warm Gold Accent palette, DM Sans, 4px spacin
 js/app.js           Word of the Day, search, filtering, term detail rendering
 data/terms.js       The term library (generated, don't edit by hand)
 tools/build_terms.py  Regenerates data/terms.js from the term spreadsheet
+design-guidance.md  Design system guide for reuse: tokens, colour, type, components
 ```
 
 ## Updating the term library
