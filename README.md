@@ -43,3 +43,4 @@ The script prints any "Related Terms" it couldn't match to a term in the library
 - Material Design 3 color roles with a Brazilian-flag-inspired Warm Gold Accent palette
 - All text colors pass WCAG AA contrast (4.5:1 for body text)
 - Designed in Figma, mobile-first at 390×844
+- Full design system, ready to reuse in other web apps: [design-guidance.md](design-guidance.md)
